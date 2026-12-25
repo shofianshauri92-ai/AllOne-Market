@@ -1,0 +1,6 @@
+{
+  "name": "AllinOne Market - Toko Reseller & AI Marketing Studio",
+  "description": "Platform toko online PWA dan AI Marketing Studio otomatis untuk reseller Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
